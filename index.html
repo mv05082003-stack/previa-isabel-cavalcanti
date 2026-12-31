@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isabel Cavalcanti — Veterinária domiciliar em Jaboatão e Recife/PE</title>
+<meta name="description" content="Isabel Cavalcanti, médica veterinária (CRMV-PE 7475). Atendimento domiciliar para cães e gatos em Jaboatão, Recife e região. Consultas, vacinação, exames, check-ups e curativos em casa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,550&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#fff9f0;--menta:#e7f4ea;--menta2:#d3ecdb;--verde:#12634a;--verde2:#1d9e6c;--verde-escuro:#0c3d2e;--texto:#20312a;--suave:#5c6f66;--linha:#d9e8dc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Manrope",system-ui,sans-serif;color:var(--texto);background:var(--creme);line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:650;line-height:1.08;letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:550;color:var(--verde2)}
+.rotulo{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:800;color:var(--verde2);margin-bottom:14px}
+section{padding:76px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap;font-weight:800;font-size:.98rem;padding:15px 26px;border-radius:999px;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-zap{background:var(--verde2);color:#fff;box-shadow:0 10px 24px rgba(29,158,108,.28)}
+.btn-zap:hover{background:var(--verde)}
+.btn-vazado{border:1.5px solid var(--verde);color:var(--verde)}
+.btn svg{width:19px;height:19px;flex:none}
+header{position:sticky;top:0;z-index:50;background:rgba(255,249,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:11px;min-width:0}
+.logo-marca{width:42px;height:42px;flex:none;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;font-family:"Fraunces",serif;font-size:1.02rem;font-weight:650}
+.logo-txt{line-height:1.15;min-width:0}
+.logo-txt strong{font-family:"Fraunces",serif;font-size:1.08rem;display:block;white-space:nowrap}
+.logo-txt span{font-size:.74rem;color:var(--suave);font-weight:600;white-space:nowrap}
+nav{display:flex;gap:26px;font-weight:700;font-size:.92rem;color:var(--verde-escuro)}
+nav a:hover{color:var(--verde2)}
+.header-in .btn{padding:11px 20px;font-size:.9rem}
+.hero{position:relative;padding:64px 0 70px;background:radial-gradient(560px 380px at 88% 8%,var(--menta2) 0,transparent 65%),radial-gradient(480px 340px at -6% 90%,var(--menta) 0,transparent 60%),var(--creme)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.selo{display:inline-flex;align-items:center;gap:8px;background:var(--menta);color:var(--verde);font-weight:800;font-size:.8rem;padding:8px 15px;border-radius:999px;margin-bottom:22px}
+.selo i{width:8px;height:8px;border-radius:50%;background:var(--verde2);flex:none}
+h1{font-size:clamp(2.55rem,6vw,4.3rem);color:var(--verde-escuro)}
+.hero p.lead{margin:22px 0 30px;font-size:1.13rem;color:var(--suave);max-width:34rem}
+.hero-botoes{display:flex;flex-wrap:wrap;gap:14px}
+.hero-nota{margin-top:18px;font-size:.88rem;color:var(--suave);font-weight:600}
+.painel{position:relative;justify-self:center;width:min(400px,100%)}
+.painel::before{content:"";position:absolute;inset:-22px -14px auto auto;width:72%;height:72%;border-radius:50%;background:radial-gradient(circle,rgba(29,158,108,.35),transparent 68%);filter:blur(6px)}
+.arco{position:relative;z-index:1;border-radius:999px 999px 26px 26px;border:1.5px solid #bfe0cc;background:linear-gradient(170deg,#f2fbf3,var(--menta) 58%,#cdeeda);padding:52px 30px 78px;text-align:center;box-shadow:0 24px 50px rgba(12,61,46,.12);overflow:hidden}
+.patas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.arco-iniciais{width:104px;height:104px;margin:0 auto 18px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;font-family:"Fraunces",serif;font-size:2.15rem;font-weight:650;position:relative}
+.arco h2{font-size:1.85rem;color:var(--verde-escuro);position:relative}
+.arco .cargo{margin-top:7px;font-weight:700;color:var(--verde);font-size:.95rem;position:relative}
+.arco .crmv{margin-top:4px;font-size:.85rem;color:var(--suave);font-weight:600;position:relative}
+.bichos{display:flex;justify-content:center;gap:10px;margin-top:22px;flex-wrap:wrap;position:relative}
+.chip{background:#fff;border:1px solid var(--linha);color:var(--verde-escuro);font-weight:800;font-size:.82rem;padding:8px 15px;border-radius:999px}
+.selo-cidade{position:absolute;z-index:2;left:-14px;bottom:34px;background:#fff;border:1px solid var(--linha);border-radius:16px;padding:12px 16px;box-shadow:0 14px 30px rgba(12,61,46,.13);font-size:.85rem;font-weight:800;color:var(--verde-escuro);line-height:1.3}
+.selo-cidade span{display:block;font-weight:600;color:var(--suave);font-size:.78rem}
+.faixa{background:var(--verde-escuro);color:#eaf6ee;padding:30px 0}
+.faixa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.faixa-item{display:flex;gap:14px;align-items:flex-start}
+.faixa-icone{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid rgba(255,255,255,.35);display:grid;place-items:center}
+.faixa-icone svg{width:21px;height:21px}
+.faixa-item strong{display:block;font-family:"Fraunces",serif;font-size:1.08rem;font-weight:650}
+.faixa-item span{font-size:.9rem;color:#bcd8c6}
+.cabecalho-secao{max-width:640px;margin-bottom:42px}
+.cabecalho-secao h2{font-size:clamp(2rem,4.4vw,2.9rem);color:var(--verde-escuro)}
+.cabecalho-secao p{margin-top:14px;color:var(--suave);font-size:1.04rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:22px;padding:28px 26px;display:flex;flex-direction:column;transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(12,61,46,.10)}
+.card-icone{width:52px;height:52px;border-radius:50%;background:var(--menta);display:grid;place-items:center;margin-bottom:18px;flex:none}
+.card-icone svg{width:25px;height:25px}
+.card h3{font-size:1.32rem;color:var(--verde-escuro);margin-bottom:9px}
+.card p{color:var(--suave);font-size:.97rem;flex:1}
+.card a{margin-top:18px;font-weight:800;color:var(--verde2);font-size:.94rem}
+.card a:hover{color:var(--verde)}
+.sobre{background:var(--menta)}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:center}
+.sobre-painel{border-radius:26px;background:linear-gradient(165deg,var(--verde),var(--verde-escuro));color:#eaf6ee;padding:44px 34px;text-align:center;position:relative;overflow:hidden}
+.sobre-painel .arco-iniciais{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.45);margin-bottom:16px}
+.sobre-painel h3{font-size:1.7rem;position:relative}
+.sobre-painel p{position:relative;color:#bcd8c6;font-weight:600;font-size:.94rem;margin-top:6px}
+.sobre h2{font-size:clamp(2rem,4.4vw,2.9rem);color:var(--verde-escuro)}
+.sobre .texto{margin:18px 0 24px;color:#41544a;font-size:1.05rem;max-width:36rem}
+.check{list-style:none;display:grid;gap:12px;margin-bottom:30px}
+.check li{display:flex;gap:11px;align-items:flex-start;font-weight:700;color:var(--verde-escuro)}
+.check svg{width:21px;height:21px;flex:none;margin-top:2px}
+.faq-lista{max-width:760px}
+details{border-bottom:1px solid var(--linha)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:21px 2px;font-family:"Fraunces",serif;font-size:1.18rem;font-weight:650;color:var(--verde-escuro)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:"Manrope",sans-serif;font-size:1.45rem;font-weight:600;color:var(--verde2);flex:none;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 2px 22px;color:var(--suave);max-width:42rem}
+.contato{background:#fff;border-top:1px solid var(--linha)}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
+.contato h2{font-size:clamp(2rem,4.4vw,2.9rem);color:var(--verde-escuro)}
+.contato .texto{margin-top:14px;color:var(--suave);font-size:1.04rem;max-width:30rem}
+.contato-lista{display:grid;gap:14px}
+.contato-item{display:flex;gap:15px;align-items:center;background:var(--creme);border:1px solid var(--linha);border-radius:18px;padding:18px 20px}
+.contato-item .card-icone{margin:0;width:46px;height:46px}
+.contato-item small{display:block;text-transform:uppercase;letter-spacing:.12em;font-size:.68rem;font-weight:800;color:var(--verde2)}
+.contato-item strong{font-size:1.04rem;color:var(--verde-escuro);word-break:break-word}
+a.contato-item:hover{border-color:#bfe0cc}
+.cta{background:linear-gradient(150deg,var(--verde),var(--verde-escuro));color:#fff;text-align:center;position:relative;overflow:hidden}
+.cta-in{position:relative;max-width:680px;margin-inline:auto}
+.cta h2{font-size:clamp(2.1rem,5vw,3.2rem)}
+.cta h2 em{color:#9fe3c0}
+.cta p{margin:18px auto 30px;color:#cfe9d8;font-size:1.08rem;max-width:32rem}
+.cta .btn-zap{background:#fff;color:var(--verde-escuro);box-shadow:0 14px 30px rgba(0,0,0,.22)}
+.cta .btn-zap:hover{background:var(--menta)}
+footer{background:var(--verde-escuro);color:#bcd8c6;padding:52px 0 110px}
+.rodape-grid{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap}
+footer .logo-txt strong{color:#fff}
+footer .logo-txt span{color:#9fc4ad}
+.rodape-resumo{max-width:320px;margin-top:16px;font-size:.94rem}
+.rodape-links{display:grid;gap:10px;font-weight:700;font-size:.95rem;align-content:start}
+.rodape-links a:hover{color:#fff}
+.rodape-base{margin-top:38px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);font-size:.85rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.zap-float{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px rgba(12,61,46,.30)}
+.zap-float svg{width:31px;height:31px}
+.zap-float:hover{background:#1eb85a}
+@media (max-width:900px){
+nav{display:none}
+.hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr;gap:44px}
+.cards{grid-template-columns:1fr 1fr}
+.faixa-grid{grid-template-columns:1fr;gap:20px}
+section{padding:58px 0}
+.hero{padding:44px 0 58px}
+.painel{width:min(360px,100%)}
+}
+@media (max-width:560px){
+.wrap{width:calc(100% - 36px)}
+.cards{grid-template-columns:1fr}
+.header-in .btn{padding:10px 15px;font-size:.84rem}
+.logo-txt strong{font-size:.98rem}
+.logo-txt span{font-size:.68rem}
+.hero-botoes .btn{flex:1 1 100%}
+.selo-cidade{left:6px;bottom:18px}
+.arco{padding:44px 22px 72px}
+summary{font-size:1.08rem}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#inicio" aria-label="Isabel Cavalcanti, veterinária domiciliar">
+      <span class="logo-marca">IC</span>
+      <span class="logo-txt"><strong>Isabel Cavalcanti</strong><span>Veterinária domiciliar</span></span>
+    </a>
+    <nav>
+      <a href="#atendimentos">Atendimentos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-zap" href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20agendar%20um%20atendimento%20domiciliar%20para%20meu%20pet." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+<main id="inicio">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="selo"><i></i> Atendimento domiciliar · Cães e gatos</span>
+        <h1>Cuidado veterinário em <em>casa</em>, sem estresse para o seu pet</h1>
+        <p class="lead">Sou Isabel Cavalcanti, médica veterinária. Atendo em domicílio em Jaboatão, Recife e região, com atendimento humanizado e no conforto do lar do seu pet.</p>
+        <div class="hero-botoes">
+          <a class="btn btn-zap" href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20agendar%20um%20atendimento%20domiciliar%20para%20meu%20pet." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>Agendar pelo WhatsApp</a>
+          <a class="btn btn-vazado" href="#atendimentos">Ver atendimentos</a>
+        </div>
+        <p class="hero-nota">Jaboatão, Recife e região · PE</p>
+      </div>
+      <div class="painel">
+        <div class="arco">
+          <svg class="patas" aria-hidden="true"><defs><pattern id="pata1" width="92" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><g fill="#1d9e6c" opacity=".16"><ellipse cx="30" cy="42" rx="11" ry="9"/><ellipse cx="16" cy="28" rx="5" ry="7" transform="rotate(-18 16 28)"/><ellipse cx="27" cy="23" rx="5" ry="7"/><ellipse cx="39" cy="25" rx="5" ry="7" transform="rotate(16 39 25)"/><ellipse cx="47" cy="33" rx="4.5" ry="6" transform="rotate(30 47 33)"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#pata1)"/></svg>
+          <div class="arco-iniciais">IC</div>
+          <h2>Isabel Cavalcanti</h2>
+          <p class="cargo">Médica Veterinária · Atendimento domiciliar</p>
+          <p class="crmv">CRMV-PE 7475</p>
+          <div class="bichos"><span class="chip">🐶 Cães</span><span class="chip">🐱 Gatos</span></div>
+        </div>
+        <div class="selo-cidade">Em casa, com calma<span>Jaboatão · Recife e região</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="faixa">
+    <div class="wrap faixa-grid">
+      <div class="faixa-item">
+        <span class="faixa-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#9fe3c0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg></span>
+        <div><strong>Atendimento domiciliar</strong><span>Consulta em casa, sem o estresse do deslocamento</span></div>
+      </div>
+      <div class="faixa-item">
+        <span class="faixa-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#9fe3c0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 12C19.5 16.4 12 21 12 21Z"/></svg></span>
+        <div><strong>Cães e gatos</strong><span>Cuidado humanizado, no ritmo do seu pet</span></div>
+      </div>
+      <div class="faixa-item">
+        <span class="faixa-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#9fe3c0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.8-1.6-8-5-8-9.7V5.6L12 3l8 2.6v5.7c0 4.7-3.2 8.1-8 9.7Z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span>
+        <div><strong>CRMV-PE 7475</strong><span>Jaboatão, Recife e região</span></div>
+      </div>
+    </div>
+  </div>
+  <section id="atendimentos">
+    <div class="wrap">
+      <div class="cabecalho-secao">
+        <p class="rotulo">Atendimentos</p>
+        <h2>Como posso cuidar do seu <em>pet</em></h2>
+        <p>Atendimentos feitos em domicílio, para cães e gatos. Toque em um atendimento para conversar pelo WhatsApp.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v5a5 5 0 0 0 10 0V3"/><path d="M3.5 3H6M14 3h2.5"/><path d="M10 13v3a4.5 4.5 0 0 0 9 0v-1.5"/><circle cx="19" cy="11.5" r="2.3"/></svg></span>
+          <h3>Consulta clínica completa</h3>
+          <p>Avaliação completa do seu pet em casa, com calma e sem o estresse de sair para a clínica.</p>
+          <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20uma%20consulta%20cl%C3%ADnica%20domiciliar%20para%20meu%20pet." target="_blank" rel="noopener">Agendar consulta →</a>
+        </article>
+        <article class="card">
+          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 4.5 5 5M12 7l5 5-7.5 7.5a2.1 2.1 0 0 1-3-3L12 7Z"/><path d="m9 10 5 5M17 2.5l4.5 4.5"/></svg></span>
+          <h3>Vacinação</h3>
+          <p>Vacinas em domicílio para manter seu pet protegido. Vacinar também é um ato de amor.</p>
+          <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20vacinar%20meu%20pet%20em%20casa." target="_blank" rel="noopener">Agendar vacinação →</a>
+        </article>
+        <article class="card">
+          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3h4M11 3v5.2L5.8 18a2.4 2.4 0 0 0 2.1 3.5h8.2a2.4 2.4 0 0 0 2.1-3.5L13 8.2V3"/><path d="M8 15h8"/></svg></span>
+          <h3>Exames laboratoriais</h3>
+          <p>Coleta para exames laboratoriais em casa, com todo o cuidado que seu pet merece.</p>
+          <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Preciso%20de%20exames%20laboratoriais%20para%20meu%20pet." target="_blank" rel="noopener">Perguntar sobre exames →</a>
+        </article>
+        <article class="card">
+          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/><path d="m9 15.5 2 2 4-4.5"/></svg></span>
+          <h3>Check-up preventivo</h3>
+          <p>Check-ups preventivos e vermifugação para acompanhar a saúde do seu pet de perto.</p>
+          <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20um%20check-up%20preventivo%20para%20meu%20pet." target="_blank" rel="noopener">Agendar check-up →</a>
+        </article>
+        <article class="card">
+          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3.5h3M11 3.5v3L6.8 18a3 3 0 0 0 2.8 4h4.8a3 3 0 0 0 2.8-4L13 6.5v-3"/><path d="M8.6 14.5h6.8"/></svg></span>
+          <h3>Administração de medicamentos</h3>
+          <p>Aplicação e administração de medicamentos em domicílio, do jeito certo e sem sofrimento.</p>
+          <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Preciso%20de%20administra%C3%A7%C3%A3o%20de%20medicamentos%20para%20meu%20pet." target="_blank" rel="noopener">Falar sobre medicamentos →</a>
+        </article>
+        <article class="card">
+          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 12C19.5 16.4 12 21 12 21Z"/><path d="M12 9v6M9 12h6"/></svg></span>
+          <h3>Curativos</h3>
+          <p>Curativos feitos em casa, com atendimento humanizado e atenção a cada detalhe.</p>
+          <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Meu%20pet%20precisa%20de%20curativo%20em%20casa." target="_blank" rel="noopener">Pedir curativo →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="sobre" id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="sobre-painel">
+        <svg class="patas" aria-hidden="true"><defs><pattern id="pata2" width="92" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)"><g fill="#ffffff" opacity=".14"><ellipse cx="30" cy="42" rx="11" ry="9"/><ellipse cx="16" cy="28" rx="5" ry="7" transform="rotate(-18 16 28)"/><ellipse cx="27" cy="23" rx="5" ry="7"/><ellipse cx="39" cy="25" rx="5" ry="7" transform="rotate(16 39 25)"/><ellipse cx="47" cy="33" rx="4.5" ry="6" transform="rotate(30 47 33)"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#pata2)"/></svg>
+        <div class="arco-iniciais">IC</div>
+        <h3>Isabel Cavalcanti</h3>
+        <p>Médica Veterinária · CRMV-PE 7475<br>Atendimento domiciliar em Jaboatão, Recife e região</p>
+      </div>
+      <div>
+        <p class="rotulo">Sobre</p>
+        <h2>Atendimento <em>humanizado</em>, no conforto do lar</h2>
+        <p class="texto">Seu pet precisa de atendimento, mas você prefere evitar o estresse de sair de casa? Eu vou até você. Atendo cães e gatos em domicílio em Jaboatão, Recife e região, com consultas completas, vacinação, exames, check-ups preventivos, vermifugação, medicamentos e curativos.</p>
+        <ul class="check">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1d9e6c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" stroke-opacity=".35"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>Consultas clínicas completas em casa</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1d9e6c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" stroke-opacity=".35"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>Vacinação, vermifugação e check-ups preventivos</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1d9e6c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" stroke-opacity=".35"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>Exames laboratoriais, medicamentos e curativos</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1d9e6c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" stroke-opacity=".35"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>Cães e gatos, com atendimento humanizado</li>
+        </ul>
+        <a class="btn btn-zap" href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20agendar%20um%20atendimento%20domiciliar%20para%20meu%20pet." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>Conversar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+  <section id="duvidas">
+    <div class="wrap">
+      <div class="cabecalho-secao">
+        <p class="rotulo">Dúvidas frequentes</p>
+        <h2>Perguntas de quem <em>ama</em> pet</h2>
+      </div>
+      <div class="faq-lista">
+        <details>
+          <summary>Você atende em quais cidades?</summary>
+          <p>Atendo em domicílio em Jaboatão, Recife e região, em Pernambuco. Me chama no WhatsApp e me conta sua cidade e bairro para confirmarmos.</p>
+        </details>
+        <details>
+          <summary>Quais animais você atende?</summary>
+          <p>Atendo cães e gatos, sempre em casa, com atendimento humanizado e no ritmo de cada pet.</p>
+        </details>
+        <details>
+          <summary>O que pode ser feito em casa?</summary>
+          <p>Consultas clínicas completas, vacinação, exames laboratoriais, check-ups preventivos, vermifugação, administração de medicamentos e curativos.</p>
+        </details>
+        <details>
+          <summary>Como agendo um atendimento?</summary>
+          <p>É só chamar no WhatsApp (81) 98849-1145. Me conta o nome do pet, a espécie, sua cidade e bairro e o que está acontecendo com ele, que eu te respondo assim que possível.</p>
+        </details>
+        <details>
+          <summary>Por que atender em domicílio?</summary>
+          <p>Porque em casa o pet fica mais calmo, sem o estresse do deslocamento e da sala de espera. Isso ajuda no exame e deixa o cuidado mais leve para ele e para você.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="contato" id="contato">
+    <div class="wrap contato-grid">
+      <div>
+        <p class="rotulo">Contato</p>
+        <h2>Vamos cuidar do seu pet <em>juntos</em>?</h2>
+        <p class="texto">Chame no WhatsApp, conte o nome do pet, a espécie, sua cidade e bairro e o que está acontecendo. Respondo assim que possível.</p>
+      </div>
+      <div class="contato-lista">
+        <a class="contato-item" href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20agendar%20um%20atendimento%20domiciliar%20para%20meu%20pet." target="_blank" rel="noopener">
+          <span class="card-icone"><svg viewBox="0 0 24 24" fill="#12634a" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg></span>
+          <span><small>WhatsApp</small><strong>(81) 98849-1145</strong></span>
+        </a>
+        <a class="contato-item" href="https://www.instagram.com/isabelcavalcanti.vet/" target="_blank" rel="noopener">
+          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.9" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#12634a" stroke="none"/></svg></span>
+          <span><small>Instagram</small><strong>@isabelcavalcanti.vet</strong></span>
+        </a>
+        <div class="contato-item">
+          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
+          <span><small>Área de atendimento</small><strong>Jaboatão, Recife e região · PE</strong></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cta">
+    <svg class="patas" aria-hidden="true"><defs><pattern id="pata3" width="104" height="104" patternUnits="userSpaceOnUse" patternTransform="rotate(12)"><g fill="#ffffff" opacity=".12"><ellipse cx="34" cy="48" rx="12" ry="10"/><ellipse cx="18" cy="32" rx="5.5" ry="8" transform="rotate(-18 18 32)"/><ellipse cx="30" cy="26" rx="5.5" ry="8"/><ellipse cx="44" cy="29" rx="5.5" ry="8" transform="rotate(16 44 29)"/><ellipse cx="53" cy="38" rx="5" ry="7" transform="rotate(30 53 38)"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#pata3)"/></svg>
+    <div class="wrap cta-in">
+      <h2>Seu pet cuidado em <em>casa</em>, com carinho</h2>
+      <p>Agende a consulta, a vacina ou o check-up do seu cão ou gato sem sair de casa.</p>
+      <a class="btn btn-zap" href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20agendar%20um%20atendimento%20domiciliar%20para%20meu%20pet." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>Agendar pelo WhatsApp</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="rodape-grid">
+      <div>
+        <a class="logo" href="#inicio">
+          <span class="logo-marca">IC</span>
+          <span class="logo-txt"><strong>Isabel Cavalcanti</strong><span>Veterinária domiciliar · CRMV-PE 7475</span></span>
+        </a>
+        <p class="rodape-resumo">Atendimento veterinário domiciliar para cães e gatos em Jaboatão, Recife e região.</p>
+      </div>
+      <div class="rodape-links">
+        <a href="#atendimentos">Atendimentos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#duvidas">Dúvidas frequentes</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="rodape-links">
+        <a href="https://wa.me/5581988491145" target="_blank" rel="noopener">WhatsApp (81) 98849-1145</a>
+        <a href="https://www.instagram.com/isabelcavalcanti.vet/" target="_blank" rel="noopener">Instagram @isabelcavalcanti.vet</a>
+        <span>Jaboatão, Recife e região · PE</span>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <span>© Isabel Cavalcanti · CRMV-PE 7475</span>
+      <span>Atendimento domiciliar para cães e gatos</span>
+    </div>
+  </div>
+</footer>
+<a class="zap-float" href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20agendar%20um%20atendimento%20domiciliar%20para%20meu%20pet." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
+</body>
+</html>
