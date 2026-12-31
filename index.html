@@ -54,7 +54,7 @@ h1{font-size:clamp(2.55rem,6vw,4.3rem);color:var(--verde-escuro)}
 .arco .crmv{margin-top:4px;font-size:.85rem;color:var(--suave);font-weight:600;position:relative}
 .bichos{display:flex;justify-content:center;gap:10px;margin-top:22px;flex-wrap:wrap;position:relative}
 .chip{background:#fff;border:1px solid var(--linha);color:var(--verde-escuro);font-weight:800;font-size:.82rem;padding:8px 15px;border-radius:999px}
-.selo-cidade{position:absolute;z-index:2;left:-14px;bottom:34px;background:#fff;border:1px solid var(--linha);border-radius:16px;padding:12px 16px;box-shadow:0 14px 30px rgba(12,61,46,.13);font-size:.85rem;font-weight:800;color:var(--verde-escuro);line-height:1.3}
+.selo-cidade{position:absolute;z-index:2;left:-14px;bottom:112px;background:#fff;border:1px solid var(--linha);border-radius:16px;padding:12px 16px;box-shadow:0 14px 30px rgba(12,61,46,.13);font-size:.85rem;font-weight:800;color:var(--verde-escuro);line-height:1.3}
 .selo-cidade span{display:block;font-weight:600;color:var(--suave);font-size:.78rem}
 .faixa{background:var(--verde-escuro);color:#eaf6ee;padding:30px 0}
 .faixa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
@@ -121,6 +121,33 @@ footer .logo-txt span{color:#9fc4ad}
 .zap-float{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px rgba(12,61,46,.30)}
 .zap-float svg{width:31px;height:31px}
 .zap-float:hover{background:#1eb85a}
+
+img{max-width:100%}
+.hero-foto{position:relative;z-index:1;border-radius:999px 999px 26px 26px;overflow:hidden;border:1.5px solid #bfe0cc;box-shadow:0 24px 50px rgba(12,61,46,.16)}
+.hero-foto img{width:100%;height:520px;object-fit:cover;object-position:center;display:block}
+.hero-foto-legenda{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,249,240,.94);border-radius:16px;padding:12px 16px;text-align:center}
+.hero-foto-legenda strong{font-family:"Fraunces",serif;color:var(--verde-escuro);font-size:1.12rem;display:block}
+.hero-foto-legenda span{font-size:.84rem;color:var(--suave);font-weight:700}
+.faixa-fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.faixa-fotos figure{border-radius:18px;overflow:hidden;border:1px solid var(--linha)}
+.faixa-fotos img{width:100%;height:190px;object-fit:cover;display:block}
+.card-foto{margin:-28px -26px 20px}
+.card-foto img{width:100%;height:180px;object-fit:cover;object-position:center 25%;display:block}
+.card{overflow:hidden}
+.galeria{background:#fff;border-top:1px solid var(--linha)}
+.carrossel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.carrossel::-webkit-scrollbar{display:none}
+.carrossel figure{flex:0 0 min(78%,420px);scroll-snap-align:start;border-radius:22px;overflow:hidden;border:1px solid var(--linha);background:var(--creme)}
+.carrossel img{width:100%;height:300px;object-fit:cover;display:block}
+.carrossel figcaption{padding:14px 18px;font-weight:800;color:var(--verde-escuro);font-size:.95rem}
+.carrossel figcaption span{display:block;font-weight:600;color:var(--suave);font-size:.86rem;margin-top:2px}
+.sobre-foto{border-radius:26px;overflow:hidden;position:relative;box-shadow:0 20px 44px rgba(12,61,46,.16)}
+.sobre-foto img{width:100%;height:100%;min-height:420px;object-fit:cover;display:block}
+.sobre-foto-legenda{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(12,61,46,.88);color:#eaf6ee;border-radius:16px;padding:14px 18px}
+.sobre-foto-legenda strong{font-family:"Fraunces",serif;font-size:1.2rem;display:block}
+.sobre-foto-legenda span{font-size:.88rem;color:#bcd8c6;font-weight:600}
+@media (max-width:900px){.faixa-fotos{grid-template-columns:1fr 1fr}.hero-foto img{height:440px}}
+@media (max-width:560px){.faixa-fotos img{height:150px}.hero-foto img{height:400px}.carrossel figure{flex-basis:84%}.carrossel img{height:260px}.sobre-foto img{min-height:340px}}
 @media (max-width:900px){
 nav{display:none}
 .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr;gap:44px}
@@ -137,7 +164,7 @@ section{padding:58px 0}
 .logo-txt strong{font-size:.98rem}
 .logo-txt span{font-size:.68rem}
 .hero-botoes .btn{flex:1 1 100%}
-.selo-cidade{left:6px;bottom:18px}
+.selo-cidade{left:6px;bottom:112px}
 .arco{padding:44px 22px 72px}
 summary{font-size:1.08rem}
 }
@@ -173,18 +200,22 @@ summary{font-size:1.08rem}
         <p class="hero-nota">Jaboatão, Recife e região · PE</p>
       </div>
       <div class="painel">
-        <div class="arco">
-          <svg class="patas" aria-hidden="true"><defs><pattern id="pata1" width="92" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><g fill="#1d9e6c" opacity=".16"><ellipse cx="30" cy="42" rx="11" ry="9"/><ellipse cx="16" cy="28" rx="5" ry="7" transform="rotate(-18 16 28)"/><ellipse cx="27" cy="23" rx="5" ry="7"/><ellipse cx="39" cy="25" rx="5" ry="7" transform="rotate(16 39 25)"/><ellipse cx="47" cy="33" rx="4.5" ry="6" transform="rotate(30 47 33)"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#pata1)"/></svg>
-          <div class="arco-iniciais">IC</div>
-          <h2>Isabel Cavalcanti</h2>
-          <p class="cargo">Médica Veterinária · Atendimento domiciliar</p>
-          <p class="crmv">CRMV-PE 7475</p>
-          <div class="bichos"><span class="chip">🐶 Cães</span><span class="chip">🐱 Gatos</span></div>
+        <div class="hero-foto">
+          <img src="assets/consulta-em-casa.webp" alt="Atendimento veterinário domiciliar de um cão em casa" fetchpriority="high">
+          <div class="hero-foto-legenda"><strong>Isabel Cavalcanti</strong><span>Médica Veterinária · CRMV-PE 7475 · Cães e gatos</span></div>
         </div>
         <div class="selo-cidade">Em casa, com calma<span>Jaboatão · Recife e região</span></div>
       </div>
     </div>
   </div>
+  <div class="wrap" style="padding-bottom:54px;background:var(--creme)">
+      <div class="faixa-fotos">
+        <figure><img src="assets/gato-consulta.jpg" alt="Gato em consulta veterinária"></figure>
+        <figure><img src="assets/vacinacao-filhote.webp" alt="Filhote recebendo vacinação"></figure>
+        <figure><img src="assets/filhote-em-casa.jpg" alt="Filhote de cão em casa"></figure>
+        <figure><img src="assets/gato-em-casa.jpg" alt="Gato em casa, perto da janela"></figure>
+      </div>
+    </div>
   <div class="faixa">
     <div class="wrap faixa-grid">
       <div class="faixa-item">
@@ -210,37 +241,37 @@ summary{font-size:1.08rem}
       </div>
       <div class="cards">
         <article class="card">
-          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v5a5 5 0 0 0 10 0V3"/><path d="M3.5 3H6M14 3h2.5"/><path d="M10 13v3a4.5 4.5 0 0 0 9 0v-1.5"/><circle cx="19" cy="11.5" r="2.3"/></svg></span>
+          <div class="card-foto"><img src="assets/atendimento-domiciliar.webp" alt="Consulta veterinária em domicílio"></div><span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v5a5 5 0 0 0 10 0V3"/><path d="M3.5 3H6M14 3h2.5"/><path d="M10 13v3a4.5 4.5 0 0 0 9 0v-1.5"/><circle cx="19" cy="11.5" r="2.3"/></svg></span>
           <h3>Consulta clínica completa</h3>
           <p>Avaliação completa do seu pet em casa, com calma e sem o estresse de sair para a clínica.</p>
           <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20uma%20consulta%20cl%C3%ADnica%20domiciliar%20para%20meu%20pet." target="_blank" rel="noopener">Agendar consulta →</a>
         </article>
         <article class="card">
-          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 4.5 5 5M12 7l5 5-7.5 7.5a2.1 2.1 0 0 1-3-3L12 7Z"/><path d="m9 10 5 5M17 2.5l4.5 4.5"/></svg></span>
+          <div class="card-foto"><img src="assets/vacinacao.webp" alt="Vacinação de filhote"></div><span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 4.5 5 5M12 7l5 5-7.5 7.5a2.1 2.1 0 0 1-3-3L12 7Z"/><path d="m9 10 5 5M17 2.5l4.5 4.5"/></svg></span>
           <h3>Vacinação</h3>
           <p>Vacinas em domicílio para manter seu pet protegido. Vacinar também é um ato de amor.</p>
           <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20vacinar%20meu%20pet%20em%20casa." target="_blank" rel="noopener">Agendar vacinação →</a>
         </article>
         <article class="card">
-          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3h4M11 3v5.2L5.8 18a2.4 2.4 0 0 0 2.1 3.5h8.2a2.4 2.4 0 0 0 2.1-3.5L13 8.2V3"/><path d="M8 15h8"/></svg></span>
+          <div class="card-foto"><img src="assets/gato-checkup.jpg" alt="Gato em exame veterinário"></div><span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3h4M11 3v5.2L5.8 18a2.4 2.4 0 0 0 2.1 3.5h8.2a2.4 2.4 0 0 0 2.1-3.5L13 8.2V3"/><path d="M8 15h8"/></svg></span>
           <h3>Exames laboratoriais</h3>
           <p>Coleta para exames laboratoriais em casa, com todo o cuidado que seu pet merece.</p>
           <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Preciso%20de%20exames%20laboratoriais%20para%20meu%20pet." target="_blank" rel="noopener">Perguntar sobre exames →</a>
         </article>
         <article class="card">
-          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/><path d="m9 15.5 2 2 4-4.5"/></svg></span>
+          <div class="card-foto"><img src="assets/gato-em-casa.jpg" alt="Gato tranquilo em casa"></div><span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/><path d="m9 15.5 2 2 4-4.5"/></svg></span>
           <h3>Check-up preventivo</h3>
           <p>Check-ups preventivos e vermifugação para acompanhar a saúde do seu pet de perto.</p>
           <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Quero%20um%20check-up%20preventivo%20para%20meu%20pet." target="_blank" rel="noopener">Agendar check-up →</a>
         </article>
         <article class="card">
-          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3.5h3M11 3.5v3L6.8 18a3 3 0 0 0 2.8 4h4.8a3 3 0 0 0 2.8-4L13 6.5v-3"/><path d="M8.6 14.5h6.8"/></svg></span>
+          <div class="card-foto"><img src="assets/vacinacao-filhote.webp" alt="Administração de medicamento em filhote"></div><span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3.5h3M11 3.5v3L6.8 18a3 3 0 0 0 2.8 4h4.8a3 3 0 0 0 2.8-4L13 6.5v-3"/><path d="M8.6 14.5h6.8"/></svg></span>
           <h3>Administração de medicamentos</h3>
           <p>Aplicação e administração de medicamentos em domicílio, do jeito certo e sem sofrimento.</p>
           <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Preciso%20de%20administra%C3%A7%C3%A3o%20de%20medicamentos%20para%20meu%20pet." target="_blank" rel="noopener">Falar sobre medicamentos →</a>
         </article>
         <article class="card">
-          <span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 12C19.5 16.4 12 21 12 21Z"/><path d="M12 9v6M9 12h6"/></svg></span>
+          <div class="card-foto"><img src="assets/filhote-em-casa.jpg" alt="Filhote de cão em casa"></div><span class="card-icone"><svg viewBox="0 0 24 24" fill="none" stroke="#12634a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 12C19.5 16.4 12 21 12 21Z"/><path d="M12 9v6M9 12h6"/></svg></span>
           <h3>Curativos</h3>
           <p>Curativos feitos em casa, com atendimento humanizado e atenção a cada detalhe.</p>
           <a href="https://wa.me/5581988491145?text=Ol%C3%A1%2C%20doutora%20Isabel!%20Meu%20pet%20precisa%20de%20curativo%20em%20casa." target="_blank" rel="noopener">Pedir curativo →</a>
@@ -248,13 +279,29 @@ summary{font-size:1.08rem}
       </div>
     </div>
   </section>
+  <section class="galeria" id="galeria">
+    <div class="wrap">
+      <div class="cabecalho-secao">
+        <p class="rotulo">Em casa, com carinho</p>
+        <h2>Cuidado no lugar onde seu pet se sente <em>seguro</em></h2>
+        <p>Arraste para o lado e veja como é o atendimento domiciliar: consulta, vacina e check-up sem sair de casa.</p>
+      </div>
+      <div class="carrossel">
+        <figure><img src="assets/consulta-em-casa.webp" alt="Consulta de cão em casa com a família"><figcaption>Consulta em casa<span>Com a família por perto, sem estresse</span></figcaption></figure>
+        <figure><img src="assets/gato-consulta.jpg" alt="Gato sendo examinado com estetoscópio"><figcaption>Consulta de gatos<span>Avaliação completa e com calma</span></figcaption></figure>
+        <figure><img src="assets/vacinacao.webp" alt="Filhote recebendo vacina"><figcaption>Vacinação em domicílio<span>Proteção sem sair de casa</span></figcaption></figure>
+        <figure><img src="assets/atendimento-domiciliar.webp" alt="Atendimento veterinário domiciliar de cão"><figcaption>Atendimento domiciliar<span>No conforto do lar do seu pet</span></figcaption></figure>
+        <figure><img src="assets/gato-checkup.jpg" alt="Gato em check-up veterinário"><figcaption>Check-up preventivo<span>Acompanhar a saúde de perto</span></figcaption></figure>
+        <figure><img src="assets/filhote-em-casa.jpg" alt="Filhote de cão em casa"><figcaption>Filhotes também<span>Cuidado desde os primeiros meses</span></figcaption></figure>
+        <figure><img src="assets/gato-em-casa.jpg" alt="Gato em casa perto da janela"><figcaption>Gatos em casa<span>Sem caixa de transporte, sem estresse</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
   <section class="sobre" id="sobre">
     <div class="wrap sobre-grid">
-      <div class="sobre-painel">
-        <svg class="patas" aria-hidden="true"><defs><pattern id="pata2" width="92" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)"><g fill="#ffffff" opacity=".14"><ellipse cx="30" cy="42" rx="11" ry="9"/><ellipse cx="16" cy="28" rx="5" ry="7" transform="rotate(-18 16 28)"/><ellipse cx="27" cy="23" rx="5" ry="7"/><ellipse cx="39" cy="25" rx="5" ry="7" transform="rotate(16 39 25)"/><ellipse cx="47" cy="33" rx="4.5" ry="6" transform="rotate(30 47 33)"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#pata2)"/></svg>
-        <div class="arco-iniciais">IC</div>
-        <h3>Isabel Cavalcanti</h3>
-        <p>Médica Veterinária · CRMV-PE 7475<br>Atendimento domiciliar em Jaboatão, Recife e região</p>
+      <div class="sobre-foto">
+        <img src="assets/atendimento-domiciliar.webp" alt="Atendimento veterinário domiciliar em casa">
+        <div class="sobre-foto-legenda"><strong>Isabel Cavalcanti</strong><span>Médica Veterinária · CRMV-PE 7475 · Jaboatão, Recife e região</span></div>
       </div>
       <div>
         <p class="rotulo">Sobre</p>
